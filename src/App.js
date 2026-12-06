@@ -1,23 +1,30 @@
-import logo from './logo.svg';
+import ListeTaches from './ListeTaches';
+import Connexion from './Connexion';
+import Button from './Button';
+import CompteurClass from './CompteurClass';
+import Message from './Message';
+import Notification from './Notification';
+
 import './App.css';
 
 function App() {
+
+            const taches = [
+              {id: 1,texte:"Ali"},
+              {id: 2,texte:"Mohamed"},
+              {id: 3,texte:"Bassim"}
+             
+            ];
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      
+      <Message nom="Ali" />
+      <CompteurClass />
+      <Button  couleur="yellow" texte="Cliquez-moi" />
+      <Connexion estConnecte={true} />
+      <ListeTaches items={taches} />
+      <Notification nombre={0} />
     </div>
   );
 }
